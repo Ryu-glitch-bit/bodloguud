@@ -1,0 +1,33 @@
+
+100%
+<html>
+    <head>
+        <h1>Гараас өгөгдсөн бүхэл тоо 7-тай тэнцүү эсэхийг ол.</h1>
+
+        <style>
+               body{
+        background-color: rgb(151, 191, 236); }
+        </style>
+        </head>
+        <body>
+            <a href="index.html"></a>
+            <a href="rez.html"></a>
+
+
+            <input type="number" id="asa">
+            <button onclick="yor()">Click me</button>
+            <p id="result"></p>
+            <script>
+                function yor(){
+                    var a;
+                    a=document.getElementById("asa").value;
+                    if(a==7){
+                        document.getElementById("result").innerHTML="7 toi tentsuu bn"
+                    }
+                    else{
+                        document.getElementById("result").innerHTML="wrong, try again"
+                    }
+                }
+            </script>
+        </body>
+</html>

@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <style>
+    body{
+        background-color: rgb(151, 191, 236); }
+        </style>
+<h1>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</h1>
+    </head>
+    <body>
+        <a href="reze.html">Bodlogo 1</a>
+<a href="index.html">Bodlogo 3</a>
+
+        <input type="number" id="rez">
+        <p id="result"></p>
+        <button onclick="neh()">click me</button>
+        <script>
+            function neh(){
+                var b, i=1, s=0;
+                b=document.getElementById("rez").value;
+                for(i=1; i<=b; i++){
+                   s=s+i; 
+                }document.getElementById("result").innerHTML=s;
+            }
+        </script>
+    </body>
+</html>
